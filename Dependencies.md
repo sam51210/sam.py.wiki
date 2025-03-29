@@ -6,3 +6,4 @@ You can install all of these by using [PyPI](https://pypi.org/). It should come 
 
 # Packages needed
 * [CLICK](https://click.palletsprojects.com/en/stable/quickstart/#install)
+* [LRCLIBAPI](https://lrclib.net/)
