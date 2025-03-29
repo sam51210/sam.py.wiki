@@ -8,8 +8,21 @@ As you can see in the video, it prompts the user if they want to run the script 
 
 # The actual function
 It is found at line 29 in Sampyhub.
-
-![image](https://github.com/user-attachments/assets/c7311c8e-f8dc-4376-beef-ad819ce9acb0)
+```python
+def search(name,author): # Tells you about the module if it exists
+    print("Searching...") # Tells you it's searching
+    time.sleep(3)
+    print("")
+    print(f"{bcolors.OKGREEN}Found module!{bcolors.ENDC}")
+    print("")
+    print(f"{name} by {author} [{bcolors.OKGREEN}VERIFIED{bcolors.ENDC}]")
+    if click.confirm("Do you want to run this script?"):
+        time.sleep(0.5)
+        print("Starting module...")
+        time.sleep(2)
+    else:
+        kill(499)
+```
 
 
 # Example
