@@ -4,7 +4,7 @@
 `end()` is a function in Sam.py that _finishes_ the script. It has no values, and stops the code immediately. Its most common use is at the end of all modules.
 
 ### Format
-There are is no format, simply just call `end()`.
+There is no format, simply just call `end()`.
 
 ### Actual Function
 You can find it at line 53 of Sampyhub.py.
