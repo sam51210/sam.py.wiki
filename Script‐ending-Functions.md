@@ -8,7 +8,13 @@ There are is no format, simply just call `end()`.
 
 ### Actual Function
 You can find it at line 53 of Sampyhub.py.
-![image](https://github.com/user-attachments/assets/57d50d2b-b70a-402a-a82e-58af066b3989)
+```python
+def end():
+    print("")
+    print(f"{bcolors.OKGREEN}Sam.py Message: Script ended with Status Code 200 - closing Sampyhub in 5 seconds...{bcolors.ENDC}")
+    time.sleep(5) 
+    sys.exit(200)
+```
 
 # Failure-Type Endings
 
@@ -20,7 +26,13 @@ You must provide [the most relevant status code](https://developer.mozilla.org/e
 
 ### Actual Function
 You can find it at line 43 of Sampyhub.py.
-![image](https://github.com/user-attachments/assets/d87fd7f3-b10e-413e-9607-59ae46f939d4)
+```python
+def kill(status):
+    print("")
+    print(f"{bcolors.FAIL}Sam.py Message: Run was aborted by client with Status Code {status} - closing Sampyhub in 5 seconds...{bcolors.ENDC}")
+    time.sleep(5) 
+    sys.exit(status)
+```
 
 ## ImportError
 `ImportError` isn't an explicit function, so there is no defined example or use case. However, you can find them at the imports section, with the first being at line 5.
@@ -28,20 +40,22 @@ You can find it at line 43 of Sampyhub.py.
 ### Format
 ```python
 try:
-
-    import MODULE                                                                   
-
-except ImportError:                                                                 
-
-    print("MODULE NAME MODULE DESCRIPTION")                                         
-
-    print("MODULE NAME is not installed. Run 'pip install MODULE NAME' to continue.")
-    print("MODULE NAME MODULE DESCRIPTION")
-    print("Exiting in 5 seconds...")
+    import module_name
+except ImportError:
+    print("give_module_description")
+    print("module_name module is not installed. Run 'pip install module_name' to continue.")
     time.sleep(5)
-    sys.exit(412)
+    kill(412)
 ```
 
 ### Actual Function
 You can find it dotted around the script, but the first one is found on line 5.
-![image](https://github.com/user-attachments/assets/70453636-7cd8-400b-9acf-b89a8a9919f3)
+```python
+try: # We use a try statement so it doesn't crash
+    import click # Core - So we can get user input
+except ImportError:
+    print("CLICK (Command Line Interface Creation Kit) is a Python 3 module which allows developers to get user input in their code.")
+    print("CLICK module is not installed. Run 'pip install click' to continue.")
+    time.sleep(5)
+    kill(412)
+```
